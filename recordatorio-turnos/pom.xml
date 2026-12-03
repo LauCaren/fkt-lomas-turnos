@@ -90,7 +90,7 @@
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
-            <version>42.7.14</version>
+            <version>42.7.15</version>
         </dependency>
 
         <!-- Base propia embebida: acá vive el espejo de pacientes/turnos y el canal preferido. No requiere instalar nada aparte. -->
